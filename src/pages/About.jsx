@@ -23,7 +23,7 @@ function About() {
         },
         {
             image: '/images/civil_advisor_profile_1769780247756.png',
-            name: 'Emmanuel Habimana',
+            name: 'BRUCE NIYIGABA ',
             title: 'Technical Advisor – Civil Works',
             description: 'Seasoned civil engineer specializing in building construction, structural design, and quality assurance across diverse projects.',
             email: 'e.habimana@ireme.rw',
